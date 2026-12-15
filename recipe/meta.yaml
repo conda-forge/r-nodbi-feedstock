@@ -3,7 +3,7 @@
 
 package:
   name: r-nodbi
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4535933acc8ca17f2f6cb754744c8be3b7f42f8d0a947bb312dc2bdd0afe0cf7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
